@@ -38,14 +38,13 @@ function Dashboard({ data, totalRecords, filteredRecords }) {
         </div>
         <div className="stat-card">
           <h3>Total Injuries</h3>
-          <p className="stat-value">
-            {data.reduce((sum, row) => sum + (row.NUMBER_OF_PERSONS_INJURED || 0), 0).toLocaleString()}
+          <p className="stat-value">{totalInjuries.toLocaleString()}
           </p>
         </div>
         <div className="stat-card">
           <h3>Fatal Crashes</h3>
           <p className="stat-value">
-            {data.filter(row => row.FATAL === true || row.FATAL === 'True').length.toLocaleString()}
+            {totalKilled.toLocaleString()}
           </p>
         </div>
       </div>
