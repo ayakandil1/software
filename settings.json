@@ -1,0 +1,10 @@
+{
+    "debug.javascript.usePreview": true,
+    "debug.javascript.codelens.npmScripts": "all",
+    "debug.node.autoAttach": "on",
+    "debug.chrome.useV3": true,
+    "javascript.updateImportsOnFileMove.enabled": "always",
+    "editor.codeActionsOnSave": {
+        "source.fixAll.eslint": "explicit"
+    }
+}
