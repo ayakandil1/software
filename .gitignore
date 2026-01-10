@@ -22,3 +22,21 @@ yarn-error.log*
 
 # vercel
 .vercel
+
+# Chrome debug profile
+chrome-debug-profile/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+logs/
+*.log
