@@ -5,6 +5,7 @@ import BoroughBarChart from './Visualizations/BoroughBarChart';
 import InjuryTypeChart from './Visualizations/InjuryTypeChart';
 import HeatmapChart from './Visualizations/HeatmapChart';
 import CrashMap from './Visualizations/CrashMap';
+import YearCrashScatter from './Visualizations/area';
 
 function Dashboard({ data, totalRecords, filteredRecords }) {
   const totalInjuries = data.reduce((sum, row) => {
@@ -65,11 +66,17 @@ function Dashboard({ data, totalRecords, filteredRecords }) {
           <InjuryTypeChart data={data} />
         </div>
 
+        <div className="chart-container">
+          <h3>🏙️ Yearly Crash Frequency</h3>
+          <YearCrashScatter data={data} />
+        </div>
+
 
         <div className="chart-container">
           <h3>🕐 Crashes by Hour and Day</h3>
           <HeatmapChart data={data} />
         </div>
+
 
         <div className="chart-container full-width">
           <h3>🗺️ Geographic Distribution</h3>

@@ -23,7 +23,7 @@ function App() {
 
   // Load CSV data - ONLY FIRST 50 ROWS
   useEffect(() => {
-    const MAX_ROWS = 5000;
+    const MAX_ROWS = 9526;
     const loadedRows = [];
 
     fetch('/data/preprocessed_df_merged.csv.gz')
